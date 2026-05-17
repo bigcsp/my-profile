@@ -15,3 +15,20 @@ button.addEventListener("click", function() {
   button.style.background = "#16a34a";
 
 });
+// Find the toggle button
+let toggleBtn = document.getElementById("toggleMode");
+
+// When it is clicked
+toggleBtn.addEventListener("click", function() {
+
+  // Add or remove the "dark" class on the body
+  document.body.classList.toggle("dark");
+
+  // Change the button text depending on the mode
+  if (document.body.classList.contains("dark")) {
+    toggleBtn.textContent = "☀️ Light mode";
+  } else {
+    toggleBtn.textContent = "🌙 Dark mode";
+  }
+
+});

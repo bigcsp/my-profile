@@ -114,6 +114,72 @@ button:hover {
   transition: opacity 0.4s ease;
 }
 
+
 .hidden {
   display: none;
+}
+.toggle-btn {
+  width: auto;
+  padding: 6px 14px;
+  font-size: 12px;
+  background: transparent;
+  color: #64748b;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 1.25rem;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s;
+}
+
+.toggle-btn:hover {
+  background: #f1f5f9;
+}
+
+/* Dark mode styles */
+body.dark {
+  background: #0f172a;
+}
+
+body.dark .card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+body.dark h1 {
+  color: #f1f5f9;
+}
+
+body.dark .role {
+  color: #94a3b8;
+}
+
+body.dark .label {
+  color: #64748b;
+}
+
+body.dark .value {
+  color: #e2e8f0;
+}
+
+body.dark .divider {
+  background: #334155;
+}
+
+body.dark .info-row {
+  border-color: #1e293b;
+}
+
+body.dark .toggle-btn {
+  color: #94a3b8;
+  border-color: #334155;
+}
+
+body.dark .toggle-btn:hover {
+  background: #334155;
+}
+
+body.dark .message {
+  background: #1e3a5f;
+  color: #93c5fd;
 }
